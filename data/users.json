@@ -1,0 +1,32 @@
+[
+  {
+    "email": "rupali.mangla5055@gmail.com",
+    "password": "123456"
+  },
+  {
+    "email": "rupali.mangla@gmail.com",
+    "password": "7890"
+  },
+  {
+    "id": "b23c34c0-1636-4a5b-a90f-45686b09ccca",
+    "email": "rupalimangla.9842@gmail.com",
+    "name": "Rupali Mangla",
+    "password": "$2a$10$4VwkfdMWuldq.3c78JBWUeUzzM4tM7qLKEx7/NChksM2AFuj9.rAy",
+    "createdAt": "2026-03-03T04:57:52.387Z"
+  },
+ 
+  {
+    "id": "c88e9d00-52ae-4769-a928-16eb0dfaf0c7",
+    "email": "shubhamthakur@gmail.com",
+    "name": "Shubham Thakur",
+    "password": "$2a$10$J6/MUGfrWLJXe9Qrlm2yU.F0PfpUYIQ0LsWybl48Pb4WYgYeFwK8O",
+    "createdAt": "2026-03-10T16:14:13.097Z"
+  },
+  {
+    "id": "1ab24e4b-3f87-48c4-9dd6-28349b6f0f6e",
+    "email": "raghav@gmail.com",
+    "name": "Raghav Sharma",
+    "password": "$2a$10$YJDAvfIDNqRR6fMBKHYBaO5FWjzBNZo13uiNeNEa5xyYeGuaWt45.",
+    "createdAt": "2026-03-11T03:32:51.652Z"
+  }
+]

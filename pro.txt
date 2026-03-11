@@ -1,0 +1,56 @@
+Create a modern, fully functional mini cloud storage web application named **CloudNest** using Node.js and Express (no database, JSON/file-based storage allowed).
+
+The application should look like a professional SaaS cloud storage dashboard similar to Google Drive or Dropbox with a clean dark theme UI.
+
+## Core Requirements
+
+* User authentication (signup, login, logout)
+* User-specific file storage
+* File upload, download, delete
+* File metadata (name, size, upload date)
+* Favorites (star files)
+* Secure protected routes (login required)
+* Persistent storage using JSON/filesystem
+
+## UI/UX Requirements
+
+* Modern SaaS dashboard layout
+* Left sidebar navigation (My Files, Favorites, Storage)
+* Top bar with user profile and upload button
+* File cards grid with icons and metadata
+* Responsive design
+* Hover actions on file cards
+* Dark theme with glass/gradient styling
+* Empty state UI when no files
+* Upload progress indicator
+
+## Intermediate Features
+
+* Search files by name
+* Sort by date/size
+* Storage usage indicator
+* File type icons
+* Recent files section
+* Folder-ready structure (even if folders not implemented)
+
+## Technical Constraints (important)
+
+* Backend: Node.js + Express only
+* File handling: multer + fs
+* No database (JSON allowed)
+* REST API structure
+* Static frontend served by Express
+* Clean folder structure
+
+## Deliverables
+
+* Complete project folder structure
+* server.js
+* package.json
+* public/index.html
+* CSS styling
+* Working authentication
+* Working file system
+* Instructions to run
+
+The UI should look polished and production-like, not basic or student-level.
